@@ -6,7 +6,7 @@ require (
 	github.com/conforma/crds/api v0.1.53
 	github.com/devfile/library/v2 v2.4.0
 	github.com/konflux-ci/application-api v0.0.0-20261203143105-e55fcb8b5b78
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 	github.com/tektoncd/pipeline v1.19.0
 	gopkg.in/yaml.v2 v2.4.0
